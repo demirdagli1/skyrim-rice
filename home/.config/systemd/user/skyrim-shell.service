@@ -7,9 +7,9 @@ After=graphical-session.target plasma-plasmashell.service
 ExecStart=/usr/bin/qs -c skyrim
 Restart=always
 RestartSec=2
-# a slow memory leak must not eat the whole machine: past 3 GB the shell restarts
-MemoryHigh=2500M
-MemoryMax=3G
+# apps started from the launcher and dock live in this unit's cgroup too:
+# no memory limit (it would throttle them), and a restart only stops qs itself
+KillMode=process
 
 [Install]
 WantedBy=graphical-session.target
