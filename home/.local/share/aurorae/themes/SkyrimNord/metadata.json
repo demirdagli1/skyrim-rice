@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "girdap"
+            }
+        ],
+        "Category": "Window Decorations",
+        "Description": "Skyrim silver hairline title bar with diamond buttons",
+        "Id": "SkyrimNord",
+        "License": "MIT",
+        "Name": "Skyrim Nord",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}

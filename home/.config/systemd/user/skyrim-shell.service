@@ -1,0 +1,15 @@
+[Unit]
+Description=Skyrim rice shell (Quickshell)
+PartOf=graphical-session.target
+After=graphical-session.target plasma-plasmashell.service
+
+[Service]
+ExecStart=/usr/bin/qs -c skyrim
+Restart=always
+RestartSec=2
+# a slow memory leak must not eat the whole machine: past 3 GB the shell restarts
+MemoryHigh=2500M
+MemoryMax=3G
+
+[Install]
+WantedBy=graphical-session.target

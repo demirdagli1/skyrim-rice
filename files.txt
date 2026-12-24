@@ -1,0 +1,26 @@
+# Files of this rice, as paths relative to the home folder. collect.sh copies them in, install.sh puts them back.
+.config/quickshell/skyrim
+.config/skyrim-rice/quicknav.json
+.config/skyrim-rice/prompt.bash
+.config/skyrim-rice/greet.sh
+.config/Kvantum/SkyrimNord
+.config/systemd/user/skyrim-shell.service
+.config/autostart/skyrim-sounds.desktop
+.config/systemd/user/plasma-plasmashell.service.d/skyrim-pin-shell.conf
+.local/share/skyrim-rice/assets
+.local/share/skyrim-rice/bridge
+.local/share/skyrim-rice/sounds
+.local/share/skyrim-rice/cava.conf
+.local/share/skyrim-rice/wallpaper-1080.png
+.local/share/skyrim-rice/wallpaper-4k.png
+.local/share/skyrim-rice/plymouth
+.local/share/skyrim-rice/sddm
+.local/share/plasma/shells/org.skyrim.desktop
+.local/share/plasma/plasmoids/org.skyrim.launcherproxy
+.local/share/aurorae/themes/SkyrimNord
+.local/share/kwin/tabbox/skyrim
+.local/share/color-schemes/SkyrimNord.colors
+.local/share/konsole/Skyrim.colorscheme
+.local/share/konsole/Skyrim.profile
+.local/share/fonts/skyrim
+.local/share/dbus-1/services/fr.emersion.mako.service

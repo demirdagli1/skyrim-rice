@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Home",
+    "icon": "icon-home.svg",
+    "target": "~"
+  },
+  {
+    "name": "Firefox",
+    "icon": "",
+    "target": "app:org.mozilla.firefox"
+  },
+  {
+    "name": "Desktop",
+    "icon": "icon-projects.svg",
+    "target": "~/Masaüstü"
+  },
+  {
+    "name": "Projects",
+    "icon": "icon-projects.svg",
+    "target": "~/Masaüstü/Projeler"
+  },
+  {
+    "name": "Downloads",
+    "icon": "icon-downloads.svg",
+    "target": "~/İndirilenler"
+  },
+  {
+    "name": "Documents",
+    "icon": "icon-documents.svg",
+    "target": "~/Belgeler"
+  },
+  {
+    "name": "Music",
+    "icon": "music-note.svg",
+    "target": "~/Müzik"
+  },
+  {
+    "name": "Trash",
+    "icon": "dock-trash.svg",
+    "target": "trash:/"
+  }
+]

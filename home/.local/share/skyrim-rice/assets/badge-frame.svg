@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="92" viewBox="0 0 84 92">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A2431" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0D131C" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D2DDE8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#8B9DB0" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#C5D2DF" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Skyrim ornate shield/medallion -->
+  <path d="M42,3 L51,11 L69,14 L76,27 L76,65 L69,78 L51,81 L42,89 L33,81 L15,78 L8,65 L8,27 L15,14 L33,11 Z"
+        fill="url(#bg)" stroke="url(#rim)" stroke-width="1.5"/>
+  <!-- Inner fine bevel line -->
+  <path d="M42,8 L49,15 L65,18 L71,29 L71,63 L65,74 L49,77 L42,84 L35,77 L19,74 L13,63 L13,29 L19,18 L35,15 Z"
+        fill="none" stroke="#B8C7D6" stroke-opacity="0.28" stroke-width="0.9"/>
+</svg>

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Skyrim sesleri
+Comment=Login, lock and unlock sounds for the Skyrim rice
+Exec=python3 @HOME@/.local/share/skyrim-rice/bridge/sound-events.py
+X-KDE-autostart-phase=2
+NoDisplay=true

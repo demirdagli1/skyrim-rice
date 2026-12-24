@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="110" viewBox="0 0 420 110">
+  
+  <defs>
+    <linearGradient id="sil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6EEF6"/>
+      <stop offset="55%" stop-color="#B9C7D6"/>
+      <stop offset="100%" stop-color="#8798AA"/>
+    </linearGradient>
+    <linearGradient id="silLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0F5FA"/>
+      <stop offset="100%" stop-color="#9BAEC2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left delicate line -->
+  <line x1="6" y1="55" x2="30" y2="55" stroke="url(#sil)" stroke-width="1.2" stroke-opacity="0.75"/>
+  <circle cx="33" cy="55" r="2" fill="url(#sil)"/>
+
+  <!-- Stylized Skyrim Imperial Dragon Seal (crisp symmetric vector) -->
+  <g transform="translate(36, 4) scale(0.95)" fill="url(#sil)" stroke="#0A0F17" stroke-width="0.6">
+    <!-- Left & Right swept angular wings -->
+    <path d="M36,12 L27,26 L12,18 L18,36 L8,42 L22,52 L14,68 L28,62 L32,80 L36,96 L40,80 L44,62 L58,68 L50,52 L64,42 L54,36 L60,18 L45,26 Z" opacity="0.95"/>
+    <!-- Inner dark cutouts for iconic dragon silhouette -->
+    <path d="M36,24 L30,36 L20,30 L26,44 L18,48 L30,55 L26,64 L36,74 L46,64 L42,55 L54,48 L46,44 L52,30 L42,36 Z" fill="#101824" stroke="none"/>
+    <!-- Central dragon spine & head -->
+    <path d="M36,14 L32,24 L35,34 L31,45 L35,58 L32,70 L36,90 L40,70 L37,58 L41,45 L37,34 L40,24 Z" fill="url(#silLight)" stroke="none"/>
+    <!-- Dragon diamond crest at top -->
+    <polygon points="36,3 41,11 36,18 31,11" fill="url(#silLight)" stroke="none"/>
+  </g>
+
+  <!-- Right Nordic Celtic Knotwork + tapering horizontal line -->
+  <g transform="translate(108, 55)" fill="none" stroke="url(#sil)" stroke-linecap="round">
+    <path d="M0,0 C14,-9 28,9 42,0 C56,-9 70,9 84,0" stroke-width="1.6" stroke-opacity="0.88"/>
+    <path d="M0,0 C14,9 28,-9 42,0 C56,9 70,-9 84,0" stroke-width="1.6" stroke-opacity="0.88"/>
+    <path d="M10,0 L21,-5 L32,0 L21,5 Z" stroke-width="1.1" stroke-opacity="0.75"/>
+    <path d="M52,0 L63,-5 L74,0 L63,5 Z" stroke-width="1.1" stroke-opacity="0.75"/>
+    <line x1="88" y1="0" x2="290" y2="0" stroke="url(#sil)" stroke-width="1.1" stroke-opacity="0.55"/>
+    <polygon points="88,0 93,-3 98,0 93,3" fill="url(#sil)" stroke="none"/>
+  </g>
+</svg>

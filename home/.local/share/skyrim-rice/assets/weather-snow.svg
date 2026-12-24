@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  
+  <defs>
+    <linearGradient id="sil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6EEF6"/>
+      <stop offset="55%" stop-color="#B9C7D6"/>
+      <stop offset="100%" stop-color="#8798AA"/>
+    </linearGradient>
+    <linearGradient id="silLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0F5FA"/>
+      <stop offset="100%" stop-color="#9BAEC2"/>
+    </linearGradient>
+  </defs>
+
+  <g stroke="url(#sil)" stroke-width="2.1" stroke-linecap="round" fill="none">
+    <line x1="32" y1="6" x2="32" y2="58"/>
+    <line x1="9.5" y1="19" x2="54.5" y2="45"/>
+    <line x1="54.5" y1="19" x2="9.5" y2="45"/>
+    <!-- 6-fold snowflake barbs -->
+    <polyline points="26,12 32,18 38,12"/>
+    <polyline points="26,52 32,46 38,52"/>
+    <polyline points="14,15 19,24.5 11,27"/>
+    <polyline points="50,49 45,39.5 53,37"/>
+    <polyline points="50,15 45,24.5 53,27"/>
+    <polyline points="14,49 19,39.5 11,37"/>
+    <polygon points="32,24 39,28 39,36 32,40 25,36 25,28" stroke-width="1.6"/>
+  </g>
+</svg>

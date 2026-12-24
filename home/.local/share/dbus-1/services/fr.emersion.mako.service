@@ -1,0 +1,6 @@
+# Overrides /usr/share/dbus-1/services/fr.emersion.mako.service so mako no longer
+# claims org.freedesktop.Notifications. The Skyrim Quickshell shows notifications;
+# when it is not running, Plasma's notification service is activated instead.
+[D-BUS Service]
+Name=fr.emersion.mako
+Exec=/usr/bin/mako

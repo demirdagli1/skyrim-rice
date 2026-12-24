@@ -1,0 +1,4 @@
+/* Skyrim rice: dark new-tab page. Delete this file to undo. */
+@-moz-document url("about:home"), url("about:newtab"), url("about:blank") {
+  body, html { background: #0B1018 !important; color: #E5E0D5 !important; }
+}

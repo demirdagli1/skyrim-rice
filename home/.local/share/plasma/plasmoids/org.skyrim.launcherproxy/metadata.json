@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "org.skyrim.launcherproxy",
+        "Name": "Skyrim Launcher Proxy",
+        "Description": "Forwards the Meta key to the Skyrim Quickshell launcher",
+        "Category": "Utilities",
+        "License": "GPL-2.0+",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": ["org.kde.plasma.launchermenu"]
+}

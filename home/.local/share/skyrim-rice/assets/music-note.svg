@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38">
+  
+  <defs>
+    <linearGradient id="sil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8F0F8"/>
+      <stop offset="55%" stop-color="#BAC8D8"/>
+      <stop offset="100%" stop-color="#8799AC"/>
+    </linearGradient>
+    <linearGradient id="silLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2F7FC"/>
+      <stop offset="100%" stop-color="#9CB0C4"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M15,28 L15,10 L31,7 L31,25" fill="none" stroke="url(#sil)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="11.5" cy="28.5" rx="4.2" ry="3.2" fill="url(#sil)"/>
+  <ellipse cx="27.5" cy="25.5" rx="4.2" ry="3.2" fill="url(#sil)"/>
+</svg>

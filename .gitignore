@@ -1,0 +1,4 @@
+# the live wallpaper videos are not part of the repo
+*.mp4
+*.webm
+__pycache__/

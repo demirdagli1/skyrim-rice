@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38">
+  
+  <defs>
+    <linearGradient id="sil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8F0F8"/>
+      <stop offset="55%" stop-color="#BAC8D8"/>
+      <stop offset="100%" stop-color="#8799AC"/>
+    </linearGradient>
+    <linearGradient id="silLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2F7FC"/>
+      <stop offset="100%" stop-color="#9CB0C4"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M12,11 C15,10 23,10 26,11 L30,13.5 C32,18 32.5,23 31,27.5 C28,29.5 25.5,30 23.5,30 L22,27.5 C20,28 18,28 16,27.5 L14.5,30 C12.5,30 10,29.5 7,27.5 C5.5,23 6,18 8,13.5 Z"
+        fill="url(#sil)" fill-opacity="0.25" stroke="url(#sil)" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="14.5" cy="20.5" r="2.3" fill="url(#sil)"/>
+  <circle cx="23.5" cy="20.5" r="2.3" fill="url(#sil)"/>
+</svg>

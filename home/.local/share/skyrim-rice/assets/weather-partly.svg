@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  
+  <defs>
+    <linearGradient id="sil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8F0F8"/>
+      <stop offset="55%" stop-color="#BAC8D8"/>
+      <stop offset="100%" stop-color="#8799AC"/>
+    </linearGradient>
+    <linearGradient id="silLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2F7FC"/>
+      <stop offset="100%" stop-color="#9CB0C4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crescent moon behind cloud -->
+  <path d="M40,11 C35,13 33,19 35.5,24 C38,29 44.5,31 49.5,28.5 C46,32.5 39.5,33.5 34.5,30.5 C29.5,27.5 28,20.5 31,15.5 C33,12.5 36.5,10.8 40,11 Z"
+        fill="url(#sil)" fill-opacity="0.82"/>
+  <!-- Cloud -->
+  <path d="M16,49 L45,49 C51,49 55,45 55,39.5 C55,34.5 51.5,30.5 46.5,30 C45,23 39,18 31.5,18 C24.5,18 19,22.5 17,28.5 C11.5,29 7,33.5 7,39 C7,44.5 11,49 16,49 Z"
+        fill="url(#sil)" fill-opacity="0.34" stroke="url(#sil)" stroke-width="2.1" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "Plasma/Shell",
+    "KPlugin": {
+        "Id": "org.skyrim.desktop",
+        "Name": "Skyrim (lock screen only)",
+        "Description": "Only overrides the lock screen; everything else falls back to org.kde.plasma.desktop",
+        "License": "GPL-2.0+",
+        "Version": "1.0"
+    },
+    "X-Plasma-APIVersion": "2",
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}

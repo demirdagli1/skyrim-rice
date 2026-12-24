@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="90" viewBox="0 0 200 90">
+  <defs>
+    <linearGradient id="hide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A3646"/>
+      <stop offset="1" stop-color="#0E141C"/>
+    </linearGradient>
+  </defs>
+  <!-- side-view wyvern facing left; mouth at (10,50) -->
+  <path fill="url(#hide)" stroke="#9FB0C2" stroke-width="0.9" stroke-linejoin="round" d="
+    M 8,48 L 22,42 L 30,36 L 24,26 L 37,33 L 46,37
+    C 58,40 66,45 78,47 C 96,50 112,47 128,49 C 150,51 172,46 196,32
+    L 191,41 C 172,57 150,61 130,61 L 120,63 L 125,75 L 116,77 L 111,65
+    C 101,65 92,65 85,63 L 81,73 L 73,75 L 75,63
+    C 65,60 56,56 47,52 L 37,54 L 26,52 L 13,55 L 18,50 Z"/>
+  <!-- spine ridge -->
+  <path fill="none" stroke="#C9D3DE" stroke-width="0.7" stroke-opacity="0.6" d="M 50,39 L 53,35 L 56,40 L 60,36 L 63,42 M 132,49 L 136,45 L 139,50 L 144,46 L 147,51 L 152,47 L 155,51"/>
+  <circle cx="27" cy="41" r="1.3" fill="#E8C97A"/>
+</svg>

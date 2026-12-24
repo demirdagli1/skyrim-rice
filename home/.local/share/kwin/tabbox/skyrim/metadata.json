@@ -1,0 +1,11 @@
+{
+    "KPackageStructure": "KWin/WindowSwitcher",
+    "KPlugin": {
+        "Authors": [ { "Name": "girdap" } ],
+        "Description": "Skyrim rice: silver-framed row of window thumbnails",
+        "Id": "skyrim",
+        "License": "GPL",
+        "Name": "Skyrim"
+    },
+    "X-Plasma-API": "declarativeappletscript"
+}

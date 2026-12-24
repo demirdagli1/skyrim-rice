@@ -1,0 +1,73 @@
+/* Skyrim rice: silver-on-slate browser chrome. Delete this file to undo. */
+:root {
+  --sky-bg: #0B1018;
+  --sky-bg2: #121A25;
+  --sky-line: #8A9BB0;
+  --sky-silver: #B9C7D6;
+  --sky-text: #E5E0D5;
+  --sky-dim: #A9B4C0;
+
+  --toolbar-bgcolor: var(--sky-bg) !important;
+  --toolbar-color: var(--sky-text) !important;
+  --lwt-accent-color: var(--sky-bg) !important;
+  --lwt-text-color: var(--sky-text) !important;
+  --tab-selected-bgcolor: var(--sky-bg2) !important;
+  --tab-selected-textcolor: var(--sky-text) !important;
+  --toolbarbutton-hover-background: rgba(185,199,214,.12) !important;
+  --toolbarbutton-active-background: rgba(185,199,214,.22) !important;
+  --toolbar-field-background-color: rgba(11,14,20,.85) !important;
+  --toolbar-field-focus-background-color: #0B0E14 !important;
+  --toolbar-field-color: var(--sky-text) !important;
+  --toolbar-field-focus-color: var(--sky-text) !important;
+  --toolbar-field-border-color: var(--sky-line) !important;
+  --focus-outline-color: var(--sky-silver) !important;
+  --arrowpanel-background: var(--sky-bg) !important;
+  --arrowpanel-color: var(--sky-text) !important;
+  --arrowpanel-border-color: var(--sky-line) !important;
+  --chrome-content-separator-color: var(--sky-line) !important;
+  --tab-border-radius: 0 !important;
+  --toolbarbutton-border-radius: 0 !important;
+}
+
+#navigator-toolbox {
+  background: var(--sky-bg) !important;
+  border-bottom: 1px solid var(--sky-line) !important;
+}
+#TabsToolbar, #nav-bar, #PersonalToolbar { background: transparent !important; }
+
+/* tabs: flat, silver hairline under the selected one */
+.tab-background {
+  border-radius: 0 !important;
+  margin-block: 4px !important;
+  box-shadow: none !important;
+  border: 1px solid transparent !important;
+}
+.tabbrowser-tab[selected] .tab-background {
+  background: var(--sky-bg2) !important;
+  border-color: rgba(138,155,176,.55) !important;
+  border-bottom: 1px solid var(--sky-silver) !important;
+}
+.tab-label {
+  font-family: "Cormorant Garamond", serif !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  letter-spacing: .3px;
+}
+.tabbrowser-tab:not([selected]) .tab-label { color: var(--sky-dim) !important; }
+
+/* url bar: sharp silver frame */
+#urlbar-background {
+  border-radius: 0 !important;
+  border: 1px solid var(--sky-line) !important;
+  background: rgba(11,14,20,.85) !important;
+}
+#urlbar[focused] #urlbar-background { border-color: var(--sky-silver) !important; }
+#urlbar-input { font-family: "Cormorant Garamond", serif !important; font-size: 15px !important; font-weight: 600 !important; }
+
+/* menus and panels */
+menupopup, panel {
+  --panel-border-radius: 0 !important;
+  --panel-background: var(--sky-bg) !important;
+  --panel-color: var(--sky-text) !important;
+  --panel-border-color: var(--sky-line) !important;
+}

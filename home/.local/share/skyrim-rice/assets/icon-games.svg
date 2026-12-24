@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+  
+  <defs>
+    <linearGradient id="sil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6EEF6"/>
+      <stop offset="55%" stop-color="#B9C7D6"/>
+      <stop offset="100%" stop-color="#8798AA"/>
+    </linearGradient>
+    <linearGradient id="silLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0F5FA"/>
+      <stop offset="100%" stop-color="#9BAEC2"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M13,16 L31,16 C35,16 37,20 38,26 C38.5,30 36,33 33,33 C30.5,33 29,30 27,29 L17,29 C15,30 13.5,33 11,33 C8,33 5.5,30 6,26 C7,20 9,16 13,16 Z"
+        fill="url(#sil)" fill-opacity="0.22" stroke="url(#sil)" stroke-width="2.1" stroke-linejoin="round"/>
+  <!-- D-pad -->
+  <line x1="12" y1="22.5" x2="18" y2="22.5" stroke="url(#sil)" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="15" y1="19.5" x2="15" y2="25.5" stroke="url(#sil)" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Buttons -->
+  <circle cx="29" cy="20.5" r="1.6" fill="url(#sil)"/>
+  <circle cx="32" cy="23.5" r="1.6" fill="url(#sil)"/>
+  <circle cx="26" cy="23.5" r="1.6" fill="url(#sil)"/>
+  <circle cx="29" cy="26" r="1.6" fill="url(#sil)"/>
+</svg>
