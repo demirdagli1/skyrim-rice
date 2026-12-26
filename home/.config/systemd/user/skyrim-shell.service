@@ -4,6 +4,9 @@ PartOf=graphical-session.target
 After=graphical-session.target plasma-plasmashell.service
 
 [Service]
+# keep the video decoder off the NVIDIA card: it would keep the dGPU awake (fans, ~18 W)
+Environment=QT_FFMPEG_DECODING_HW_DEVICE_TYPES=vaapi
+Environment=CUDA_VISIBLE_DEVICES=
 ExecStart=/usr/bin/qs -c skyrim
 Restart=always
 RestartSec=2
